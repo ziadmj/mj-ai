@@ -1,12 +1,16 @@
-# MJ AI — شات بوت عربي مجاني بيجاوبك على أي سؤال
+# MJ AI — مساعد ذكاء اصطناعي عربي
 
 **MJ AI** مساعد ذكي عربي بيجاوبك على أي سؤال — علمي، ديني، رياضي، أو أي حاجة تانية — بالمصري
-وبمصادره. اتبنى لمشكلة محددة: إن حد يسأل بالعربي وياخد إجابة واضحة، ومعاها المصدر اللي اتبنت عليه.
+وبمصادره. اتبنى لمشكلة واحدة: إن حد يسأل بالعربي وياخد إجابة واضحة، ومعاها المصدر اللي اتبنت عليه.
 
 - الموقع: **https://mj-ai.pages.dev**
-- تطبيق أندرويد: **https://mj-ai.pages.dev/download**
+- الصفحة الإنجليزية: **https://mj-ai.pages.dev/en/**
 - كل اللي بيعمله: **https://mj-ai.pages.dev/features**
-- مقارنة صريحة مع ChatGPT: **https://mj-ai.pages.dev/compare**
+- مقارنة صريحة مع أدوات تانية: **https://mj-ai.pages.dev/compare**
+- عن المشروع: **https://mj-ai.pages.dev/about**
+- آخر التحديثات: **https://mj-ai.pages.dev/updates**
+- المسرد (شرح المصطلحات): **https://mj-ai.pages.dev/glossary**
+- تحميل تطبيق أندرويد: **https://mj-ai.pages.dev/download**
 
 ![شاشة المحادثة](docs/screens/chat.png)
 
@@ -28,15 +32,43 @@
 
 ![شاشة الإعدادات](docs/screens/settings.png)
 
-## مين عمله
+---
 
-**زياد عبدالباقي** — مشروع مصري مستقل، اتبنى بشكل فردي.
+# MJ AI — an Arabic-first AI assistant
 
-![شاشة الدخول](docs/screens/sign-in.png)
+**MJ AI** is an Arabic-first assistant at **https://mj-ai.pages.dev**. It was built for one problem:
+someone asks a question in Arabic and gets a clear answer, with the source it was built on, in the
+same dialect they wrote in — Egyptian Arabic in, Egyptian Arabic out.
 
-## عن المستودع ده
+- Website: **https://mj-ai.pages.dev**
+- English page: **https://mj-ai.pages.dev/en/**
+- What it does: **https://mj-ai.pages.dev/features**
+- An honest comparison: **https://mj-ai.pages.dev/compare**
+- About: **https://mj-ai.pages.dev/about**
+- Updates: **https://mj-ai.pages.dev/updates**
+- Glossary: **https://mj-ai.pages.dev/glossary**
+- Android app: **https://mj-ai.pages.dev/download**
 
-المستودع ده **صفحة تعريفية للمشروع، مش الكود المصدري**. الكود مش منشور هنا ولا في أي مكان عام،
-ومفيش أي ملفات إعداد أو مفاتيح.
+## What it does
 
-© زياد عبدالباقي — كل الحقوق محفوظة. الكود المصدري غير مشمول، والعلامة والاسم ملك صاحبهما.
+- **Any question, in Arabic** — it answers in the dialect you wrote in, and never mixes two.
+- **Web answers with named sources** — for anything that changes (a price, a result, a date) it
+  searches and prints a short «المصادر» line with the pages it actually read. When it finds no
+  source it says so instead of inventing a link.
+- **Reads files and pictures** — text, PDF and documents: summarised and answered.
+- **Writes, explains and translates** — emails, code explanations, summaries, comparisons, ideas.
+- **Generates images** from a plain description.
+- **Speaks** — reads answers aloud, and takes spoken questions.
+- **Reminders**, daily and weekly, on Cairo time.
+- **Quran and tafsir** — the full text with the Muyassar commentary, read from a verified mushaf.
+- **Rulings** — from published fatwas of Dar al-Ifta al-Misriyya, with the ruling, the evidence, the
+  mufti's name and the link to the fatwa; when there is no published ruling it says so rather than
+  composing one.
+- **Conversation memory**, and an Android app installed straight from the site.
+- **Free** for ordinary use, with no card.
+
+![Settings](docs/screens/settings.png)
+
+---
+
+المشروع من صنع **زياد عبدالباقي**. · Built by **Ziad Abdelbaky**.
