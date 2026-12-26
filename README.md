@@ -1,4 +1,6 @@
-# MJ AI — مساعد ذكاء اصطناعي عربي
+# MJ AI — مساعد عربي
+
+**MJ AI — مساعد ذكاء اصطناعي عربي** · **MJ AI — Arabic AI assistant**
 
 **MJ AI** مساعد ذكي عربي بيجاوبك على أي سؤال — علمي، ديني، رياضي، أو أي حاجة تانية — بالمصري
 وبمصادره. اتبنى لمشكلة واحدة: إن حد يسأل بالعربي وياخد إجابة واضحة، ومعاها المصدر اللي اتبنت عليه.
@@ -41,7 +43,7 @@
 
 ---
 
-# MJ AI — an Arabic-first AI assistant
+# MJ AI — Arabic AI assistant
 
 **MJ AI** is an Arabic-first assistant at **https://mj-ai.pages.dev**. It was built for one problem:
 someone asks a question in Arabic and gets a clear answer, with the source it was built on, in the
