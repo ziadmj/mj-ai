@@ -12,6 +12,13 @@
 - المسرد (شرح المصطلحات): **https://mj-ai.pages.dev/glossary**
 - تحميل تطبيق أندرويد: **https://mj-ai.pages.dev/download**
 
+## إيه اللي بيميّزه
+
+- **المصدر تحت كل إجابة.** مش بس «بحثت ولقيت» — سطر مصادر بروابط الصفحات اللي اتقرت فعلًا، ولو مفيش مصدر بيقول كده.
+- **بالمصري زي ما بتتكلم.** مابيخلطش فصحى وإنجليزي في نفس الرد.
+- **بيقول لما مش متأكد** بدل ما يخترع إجابة أو رابط.
+- **مجاني من غير بطاقة**، ويشتغل من المتصفح ومن تطبيق أندرويد على نفس الموقع.
+
 ![شاشة المحادثة](docs/screens/chat.png)
 
 ## بيعمل إيه
@@ -66,6 +73,13 @@ same dialect they wrote in — Egyptian Arabic in, Egyptian Arabic out.
   composing one.
 - **Conversation memory**, and an Android app installed straight from the site.
 - **Free** for ordinary use, with no card.
+
+## What makes it different
+
+- **The source sits under the answer.** Not "I searched" — a short sources line with the pages it actually read, and an explicit "no source found" when there isn't one.
+- **It answers in the dialect you wrote in**, and never mixes Arabic and English inside one answer.
+- **It says when it cannot confirm something** instead of inventing an answer or a link.
+- **Free, no card**, in the browser and as an Android app from the same site.
 
 ![Settings](docs/screens/settings.png)
 
