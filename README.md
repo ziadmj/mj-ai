@@ -13,7 +13,16 @@
 - عن المشروع: **https://mj-ai.pages.dev/about**
 - آخر التحديثات: **https://mj-ai.pages.dev/updates**
 - المسرد (شرح المصطلحات): **https://mj-ai.pages.dev/glossary**
+- إيه هو MJ AI بالظبط: **https://mj-ai.pages.dev/what-is-mj-ai**
 - تحميل تطبيق أندرويد: **https://mj-ai.pages.dev/download**
+
+صفحات بتشتغل من غير سؤال:
+
+- مواعيد الصلاة: **https://mj-ai.pages.dev/prayer-times**
+- حساب الزكاة: **https://mj-ai.pages.dev/zakat**
+- أسعار العملات: **https://mj-ai.pages.dev/currency**
+- القرآن والتفسير: **https://mj-ai.pages.dev/quran**
+- الأحكام الشرعية: **https://mj-ai.pages.dev/ahkam**
 
 ## إيه اللي بيميّزه
 
@@ -57,7 +66,16 @@ same dialect they wrote in — Egyptian Arabic in, Egyptian Arabic out.
 - About: **https://mj-ai.pages.dev/about**
 - Updates: **https://mj-ai.pages.dev/updates**
 - Glossary: **https://mj-ai.pages.dev/glossary**
+- What MJ AI actually is: **https://mj-ai.pages.dev/what-is-mj-ai**
 - Android app: **https://mj-ai.pages.dev/download**
+
+Ready pages, no question needed:
+
+- Prayer times: **https://mj-ai.pages.dev/prayer-times**
+- Zakat calculator: **https://mj-ai.pages.dev/zakat**
+- Currency rates: **https://mj-ai.pages.dev/currency**
+- Quran and tafsir: **https://mj-ai.pages.dev/quran**
+- Rulings: **https://mj-ai.pages.dev/ahkam**
 
 ## What it does
 
