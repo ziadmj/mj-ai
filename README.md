@@ -6,6 +6,7 @@
 وبمصادره. اتبنى لمشكلة واحدة: إن حد يسأل بالعربي وياخد إجابة واضحة، ومعاها المصدر اللي اتبنت عليه.
 
 - الموقع: **https://mj-ai.pages.dev**
+- صفحة المشروع على Google Sites: **https://sites.google.com/view/mj-ai**
 - الصفحة الإنجليزية: **https://mj-ai.pages.dev/en/**
 - كل اللي بيعمله: **https://mj-ai.pages.dev/features**
 - مقارنة صريحة مع أدوات تانية: **https://mj-ai.pages.dev/compare**
