@@ -1,3 +1,5 @@
+**MJ AI — an Arabic-first AI assistant by Ziyad Abdelbaky → https://mj-ai.pages.dev**
+
 # MJ AI — مساعد عربي
 
 **https://mj-ai.pages.dev** — الموقع الرسمي · مساعد عربي بالذكاء الاصطناعي، مجاني، وبيسمّي مصادره.
